@@ -1,0 +1,18 @@
+
+# Java compiled files
+out/
+*.class
+
+# Database credentials
+.env
+config.properties
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment variables
+.env
